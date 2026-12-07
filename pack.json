@@ -5,10 +5,8 @@
   "version": "0.1.0",
   "author": "Rigkid",
   "license": "MIT Rigkid Contributors",
-  "description": "CNetScan / CNetHost plus IpScannerWindow.",
-  "dependencies": [
-    "rigImGui"
-  ],
+  "description": "CNetScan / CNetHost LAN TCP scan plus optional IpScannerWindow when rigImGui is linked.",
+  "dependencies": [],
   "include_paths": [
     "src"
   ]

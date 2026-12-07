@@ -1,7 +1,7 @@
 #include "IpScannerWindow.h"
 
-#include "core/pack/MPack.h"
 #include "core/RigKitEngine.h"
+#include "core/pack/MPack.h"
 #include "ecs/MEcs.h"
 #include "CNetHost.h"
 #include "CNetScan.h"
@@ -11,7 +11,9 @@
 #include <algorithm>
 #include <cstdint>
 #include <cstring>
+#if defined(RIGNETSCAN_HAS_IMGUI)
 #include <imgui.h>
+#endif
 #include <string>
 #include <vector>
 
