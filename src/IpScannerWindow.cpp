@@ -11,7 +11,7 @@
 #include <algorithm>
 #include <cstdint>
 #include <cstring>
-#if defined(RIGNETSCAN_HAS_IMGUI)
+#if defined(RIGKIT_HAS_RIGIMGUI)
 #include <imgui.h>
 #endif
 #include <string>
